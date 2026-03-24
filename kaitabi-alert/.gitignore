@@ -1,0 +1,12 @@
+# 自動生成ファイル
+venv/
+tmp/
+.playwright-browsers/
+__pycache__/
+*.pyc
+.env
+
+# 一時ファイル
+data/state.json
+data/logs/
+data/targets_*.json
